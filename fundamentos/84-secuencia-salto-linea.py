@@ -1,0 +1,1 @@
+print("Tu nombre\nTu colegio\nTu ciudad")

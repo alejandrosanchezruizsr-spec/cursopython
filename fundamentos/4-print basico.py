@@ -1,0 +1,11 @@
+
+print("Texto entre comillas dobles")
+print("Texto entre comillas simples")
+print(25)
+print(3 + 4)
+print("El resultado es ", 3 + 4)
+print()
+print("Después de una línea en blanco")
+print()
+print("Alejandro sanchez ruiz")
+print(11)
